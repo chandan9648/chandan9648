@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm Chandan Chaudhary</h1>
 
 <h3 align="center">
-  Full-Stack Developer • Backend Developer • Open-Source Contributor
+  Full-Stack Developer • Backend Developer • Next.js Developer • Open-Source Contributor
 </h3>
 
 <p align="center">
-  I build scalable web applications, REST APIs, and user-focused digital products
+  I build scalable web applications, applications, REST APIs, and user-focused digital products
   using modern frontend and backend technologies.
 </p>
 
@@ -117,7 +117,7 @@ A responsive portfolio website designed to showcase my projects, technical skill
 
 **Tech Stack:** React.js • Tailwind CSS • Vite
 
-🔗 [Visit Portfolio](https://chandanchaudhary.me)
+🔗 [Visit Portfolio](https://chandanchaudhary.vercel.app)
 
 ---
 
