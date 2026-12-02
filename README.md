@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://chandanchaudhary.me">
+  <a href="https://chandanchaudhary.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-Visit_Website-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio Website" />
   </a>
   <a href="https://www.linkedin.com/in/chandan-310156273">
@@ -194,7 +194,7 @@ If you're working on an interesting project, hiring developers, or looking for a
   <a href="mailto:chandankkumar156@gmail.com">
     <img src="https://img.shields.io/badge/Email-Send_Message-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://chandanchaudhary.me">
+  <a href="https://chandanchaudhary.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-Explore_My_Work-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
 </p>
